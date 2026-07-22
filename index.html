@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<!-- VERSAO-DO-ARQUIVO: 2026-07-22-v3 (CORRIGIDO O BUG REAL: comentário quebrado no CSS
+     que apagava as variáveis de cor/fonte do site inteiro. Space Mono + PDF de letras +
+     badge Toque Junto reposicionado.)
+     Se você abrir este arquivo no GitHub e NÃO vir esta linha aqui em cima,
+     é sinal de que o arquivo antigo ainda está lá — precisa subir este de novo. -->
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLEND — Sempre Estive Aqui | Flavian Alves feat. Rafael Almeida</title>
+<meta name="description" content="BLEND — Flavian Alves feat. Rafael Almeida. Dois mundos, uma sintonia. Música que conecta alma e universo.">
+<!-- O ícone que aparece na aba do navegador, ao lado do título da página -->
+<link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<!-- Fonte "Manrope" carregada do Google Fonts (usada no corpo do texto) -->
+<!-- Nossa folha de estilos (todo o visual do site) -->
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<canvas id="stars-canvas" aria-hidden="true"></canvas>
+<div class="page-gradient" aria-hidden="true"></div>
+
+<header id="siteHeader">
+  <div class="brand">
+    <img class="brand-mark js-logo" alt="BLEND">
+    <div class="brand-text">
+      <span class="name">BLEND</span>
+      <span class="sub">Flavian Alves feat. Rafael Almeida</span>
+    </div>
+  </div>
+
+  <nav class="main-nav" aria-label="Navegação principal">
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#musicas">Músicas</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#videos">Vídeos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <div class="header-right">
+    <div class="socials">
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+      <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3V9z" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#" aria-label="Spotify"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M7 10c3.5-1 8-.5 10.5 1M7 13c3-.8 6.5-.4 9 1M7.5 16c2.5-.6 5-.3 7 .8"/></svg></a>
+    </div>
+    <button class="btn btn-primary" id="listenBtn" type="button">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      Ouvir agora
+    </button>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav" aria-label="Navegação móvel">
+  <a href="#home">Home</a>
+  <a href="#sobre">Sobre</a>
+  <a href="#musicas">Músicas</a>
+  <a href="#galeria">Galeria</a>
+  <a href="#videos">Vídeos</a>
+  <a href="#contato">Contato</a>
+  <div class="socials">
+    <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+    <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3V9z" fill="currentColor" stroke="none"/></svg></a>
+    <a href="#" aria-label="Spotify"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M7 10c3.5-1 8-.5 10.5 1M7 13c3-.8 6.5-.4 9 1M7.5 16c2.5-.6 5-.3 7 .8"/></svg></a>
+  </div>
+</nav>
+
+<main class="content">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <div class="hero-bg" id="parallaxLayer"><img class="js-hero" alt="Galáxia e dois músicos contemplando o universo"></div>
+    <div class="horizon-glow" aria-hidden="true"></div>
+
+    <div class="hero-inner reveal in-view">
+      <div class="hero-logo-row">
+        <img class="brand-mark-big js-logo-new" alt="BLEND">
+        <div>
+          <h1 class="hero-title">BLEND</h1>
+          <p class="hero-sub">Flavian Alves feat. Rafael Almeida</p>
+        </div>
+      </div>
+
+      <div class="hero-phrases">
+        <p>Dois mundos, uma sintonia.</p>
+        <p>Música que conecta alma e universo.</p>
+      </div>
+
+      <div class="hero-actions">
+        <button class="btn btn-primary" type="button" onclick="document.getElementById('listenBtn').click()">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          Ouvir agora
+        </button>
+        <a href="#sobre" class="btn btn-ghost">Conheça a história</a>
+      </div>
+
+      <div class="hero-streaming">
+        <span class="hero-streaming-label">Ouça também em</span>
+        <div class="socials" id="heroStreaming"></div>
+      </div>
+    </div>
+
+    <a href="#sobre" class="scroll-cue" aria-label="Rolar para a próxima seção">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <!-- ================= SOBRE ================= -->
+  <section id="sobre" aria-labelledby="sobre-heading">
+    <div class="about">
+      <div class="reveal">
+        <span class="eyebrow">Sobre nós</span>
+        <h2 id="sobre-heading">Acreditamos no poder da música <em>verdadeira</em>.</h2>
+        <p>BLEND é a união criativa de Flavian Alves e Rafael Almeida. Uma fusão de estilos, histórias e sentimentos que se transformam em som — nossa proposta é conectar pessoas através da emoção.</p>
+        <button type="button" class="btn btn-ghost js-story-btn">Conheça nossa história</button>
+      </div>
+      <div class="about-visual reveal reveal-delay-1">
+        <img class="js-portrait" alt="Galáxia BLEND">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CARDS ================= -->
+  <section class="cards-section" aria-label="Destaques">
+    <div class="cards">
+      <div class="card reveal">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+        <h3>Música</h3>
+        <p>Sons que atravessam dimensões e tocam o que palavras não conseguem dizer.</p>
+        <a href="#musicas">Explorar músicas →</a>
+      </div>
+      <div class="card reveal reveal-delay-1">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2.5 6.5L21 11l-6.5 2.5L12 20l-2.5-6.5L3 11l6.5-2.5z"/></svg></div>
+        <h3>Galeria</h3>
+        <p>Momentos capturados que contam histórias além dos palcos.</p>
+        <a href="#galeria">Ver galeria →</a>
+      </div>
+      <div class="card reveal reveal-delay-2">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 6.3a3 3 0 010 5.9"/><path d="M21 20c0-2.6-1.7-4.7-4-5.6"/></svg></div>
+        <h3>Conexão</h3>
+        <p>Mais que ouvintes, uma comunidade que vibra na mesma frequência.</p>
+        <a href="#contato">Fazer parte →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MÚSICAS ================= -->
+  <section id="musicas" aria-labelledby="musicas-heading">
+    <div class="release-watermark" aria-hidden="true">SEMPRE ESTIVE AQUI</div>
+    <div class="release reveal">
+      <div class="wave-bg" id="waveBg" aria-hidden="true"></div>
+      <div class="release-grid">
+        <div class="album-wrap reveal">
+          <div class="vinyl" aria-hidden="true"></div>
+          <div class="cover" id="coverInfoTrigger" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Ver informações da música Sempre Estive Aqui">
+            <img class="js-cover-fixed" alt="Capa do single Sempre Estive Aqui">
+            <span class="cover-hint" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><path d="M12 8h.01M11 12h1v5h1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Detalhes da faixa
+            </span>
+            <!-- Rótulo discreto visível só em celular/tablet (telas de toque), já que o hint
+                 acima só aparece ao passar o mouse, o que não existe no toque -->
+            <span class="cover-mobile-badge" aria-hidden="true">Toque Junto</span>
+          </div>
+        </div>
+        <div class="release-text reveal reveal-delay-1">
+          <span class="eyebrow">Lançamento</span>
+          <h2 id="musicas-heading">Sempre Estive Aqui</h2>
+          <div class="artists">Flavian Alves feat. Rafael Almeida</div>
+          <p>Uma jornada sonora sobre fé, conexão e o infinito que existe dentro de nós.</p>
+          <button class="btn btn-primary" type="button" onclick="document.getElementById('listenBtn').click()">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Ouvir agora
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WALLPAPERS ================= -->
+  <section id="galeria" aria-labelledby="galeria-heading">
+    <div class="gallery-head reveal">
+      <span class="eyebrow">Papéis de parede</span>
+      <h2 id="galeria-heading">Leve um pedaço do universo BLEND com você</h2>
+      <p>Baixe o plano de fundo para o seu computador e para o seu celular agora mesmo.</p>
+    </div>
+    <div class="wallpaper-grid">
+      <a class="wallpaper-item desktop reveal js-wallpaper-desktop" download="blend-plano-de-fundo-computador.jpg">
+        <img class="js-landscape" alt="Plano de fundo BLEND para computador">
+        <span class="wallpaper-tag">Computador</span>
+        <span class="download-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v13m0 0l-4-4m4 4l4-4"/><path d="M4 19h16"/></svg>
+          Baixar para computador
+        </span>
+      </a>
+      <a class="wallpaper-item mobile reveal reveal-delay-1 js-wallpaper-mobile" download="blend-plano-de-fundo-celular.jpg">
+        <img class="js-portrait2" alt="Plano de fundo BLEND para celular">
+        <span class="wallpaper-tag">Celular</span>
+        <span class="download-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v13m0 0l-4-4m4 4l4-4"/><path d="M4 19h16"/></svg>
+          Baixar para celular
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ================= VIDEOS ================= -->
+  <section id="videos" aria-labelledby="videos-heading">
+    <div class="gallery-head reveal">
+      <span class="eyebrow">Vídeos</span>
+      <h2 id="videos-heading">Assista aos clipes e bastidores da BLEND</h2>
+      <p>Acompanhe nossa playlist oficial no YouTube, com lançamentos, bastidores e apresentações.</p>
+    </div>
+    <!-- Para trocar a playlist do YouTube, troque o ID abaixo (const YT_PLAYLIST_ID, no topo do
+         bloco "YOUTUBE VIDEO PLAYLIST PLAYER" em js/script.js) e também no link de fallback logo abaixo -->
+    <div class="video-frame reveal">
+      <div id="ytPlayerEl"></div>
+    </div>
+    <div class="video-controls">
+      <button class="video-nav-btn" id="videoPrevBtn" type="button" aria-label="Vídeo anterior">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 6h2v12H7zM19 6L9 12l10 6V6z"/></svg>
+        Anterior
+      </button>
+      <button class="video-nav-btn" id="videoNextBtn" type="button" aria-label="Próximo vídeo">
+        Próximo
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15 6h2v12h-2zM5 6l10 6L5 18V6z"/></svg>
+      </button>
+    </div>
+    <!-- O JS (função renderVideoList, em script.js) preenche esta lista com uma miniatura
+         clicável para cada vídeo da playlist, assim que o player carrega. -->
+    <div class="video-list" id="videoList" aria-label="Lista de vídeos da playlist"></div>
+    <p class="video-fallback">
+      Não conseguiu carregar o player? <a href="https://youtube.com/playlist?list=PLKYfmMuHIKKdN_SytIRsDFn8SkHBUdWMl" target="_blank" rel="noopener">Assista a playlist direto no YouTube</a>.
+    </p>
+  </section>
+
+</main>
+
+<!-- ================= MODAL: NOSSA HISTÓRIA =================
+     Fica escondido (opacity:0) até o JS adicionar a classe "open".
+     Abre ao clicar em qualquer botão com a classe "js-story-btn". -->
+<div class="story-overlay" id="storyOverlay" role="dialog" aria-modal="true" aria-labelledby="story-heading">
+  <div class="story-panel">
+    <div class="story-panel-inner">
+      <button class="story-close" id="storyClose" type="button" aria-label="Fechar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <h2 id="story-heading">Nossa história</h2>
+      <p>Tudo começou em uma noite comum, quando dois amigos perceberam que suas vozes, ainda que diferentes, formavam uma única linguagem. Flavian trazia a sensibilidade das palavras; Rafael, a textura dos acordes.</p>
+      <p>Entre ensaios silenciosos e madrugadas de inspiração, nasceu a BLEND — não como a soma de dois artistas, mas como um terceiro som, maior do que a distância entre dois mundos.</p>
+      <p>Hoje, cada música é um convite: olhar para o alto, respirar fundo e lembrar que estamos todos, de alguma forma, conectados pelo mesmo céu.</p>
+      <div class="story-img">
+        <img class="js-portrait" alt="Galáxia BLEND">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= MODAL: SOBRE A FAIXA =================
+     Abre ao clicar na capa do disco na seção Músicas.
+     As informações (Nome, Duração, Compositor...) estão fixas aqui embaixo;
+     edite o texto diretamente se lançar uma música nova. -->
+<div class="story-overlay" id="trackInfoOverlay" role="dialog" aria-modal="true" aria-labelledby="track-info-heading">
+  <div class="story-panel">
+    <div class="story-panel-inner">
+      <button class="story-close" id="trackInfoClose" type="button" aria-label="Fechar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <h2 id="track-info-heading">Nossas músicas</h2>
+      <!-- O JS (função renderTrackInfoList, em script.js) preenche esta lista com todas as
+           faixas de TRACKS: capa, nome, compositor/intérprete e o botão "Ver letra" de cada uma. -->
+      <div class="track-info-list" id="trackInfoList"></div>
+      <!-- O JS (função openLyrics) preenche este bloco quando o usuário clica em "Ver letra";
+           some quando volta pra lista. -->
+      <div class="track-lyrics-view" id="trackLyricsView" hidden>
+        <button class="lyrics-back" id="lyricsBackBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>
+          Voltar
+        </button>
+        <h3 id="lyricsTitle"></h3>
+        <p class="lyrics-credits" id="lyricsCredits"></p>
+        <!-- A cifra aparece aqui, entre o título e o início da letra -->
+        <div class="lyrics-chords" id="lyricsChords" hidden></div>
+        <div class="lyrics-text" id="lyricsText"></div>
+        <!-- Só aparece quando a música tem um PDF de letra cadastrado (campo lyricsPdf em TRACKS) -->
+        <a class="lyrics-download" id="lyricsDownload" href="#" download hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+          Baixar letra (PDF)
+        </a>
+      </div>
+      <!-- O JS (função openChords) preenche este bloco ao clicar em "Toque Junto" -->
+      <div class="track-lyrics-view" id="trackChordsView" hidden>
+        <button class="lyrics-back" id="chordsBackBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>
+          Voltar
+        </button>
+        <h3 id="chordsTitle"></h3>
+        <p class="lyrics-credits">Cifra para tocar junto</p>
+        <div class="lyrics-text" id="chordsText"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= RODAPÉ / CONTATO ================= -->
+<footer id="contato">
+  <div class="footer-top">
+    <div class="brand">
+      <img class="brand-mark js-logo" alt="BLEND">
+      <div class="brand-text">
+        <span class="name">BLEND</span>
+        <span class="sub">Flavian Alves feat. Rafael Almeida</span>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="Links do rodapé">
+      <a href="#home">Home</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#musicas">Músicas</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#videos">Vídeos</a>
+      <a href="#contato">Contato</a>
+      <div class="contact-btn-group">
+        <button class="contact-btn" id="phoneBtn" type="button" aria-label="Ver telefone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5c0 8.5 6.5 15 15 15l3-4-6-2-2 2c-2.5-1-5-3.5-6-6l2-2-2-6-4 3z"/></svg>
+        </button>
+        <button class="contact-btn" id="emailBtn" type="button" aria-label="Ver e-mail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>
+        </button>
+      </div>
+    </nav>
+    <div class="socials" id="footerStreaming"></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 BLEND. Todos os direitos reservados.</span>
+    <span>Feito com fé, som e universo.</span>
+  </div>
+</footer>
+
+<!-- ================= PLAYER ================= -->
+<audio id="audioPlayer" preload="metadata"></audio>
+<div class="player" id="player">
+  <button class="player-minimize" id="playerMinimize" type="button" aria-label="Minimizar player">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 12h12"/></svg>
+  </button>
+  <button class="player-close" id="playerClose" type="button" aria-label="Fechar player">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <div class="player-handle" id="playerHandle">
+    <span class="grip" aria-hidden="true"></span>
+  </div>
+  <div class="player-body">
+    <div class="player-row player-row-top">
+      <div class="player-art"><img class="js-player-cover" alt="Capa da faixa atual"></div>
+      <div class="player-meta">
+        <div class="t">Sempre Estive Aqui</div>
+        <div class="a">Flavian Alves ft. Rafael Almeida</div>
+      </div>
+      <button class="repeat-btn" id="repeatBtn" type="button" aria-label="Repetir (desativado)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h13a3 3 0 013 3v2"/><path d="M20 17H7a3 3 0 01-3-3v-2"/><path d="M8 4L4 7l4 3"/><path d="M16 20l4-3-4-3"/></svg>
+        <span class="repeat-one-badge" aria-hidden="true">1</span>
+      </button>
+      <button class="queue-btn" id="queueBtn" type="button" aria-label="Ver lista de músicas" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h11M4 12h11M4 17h7"/><circle cx="19" cy="17" r="2.2"/><path d="M21.2 17V7l-3 1"/></svg>
+      </button>
+      <button class="platforms-btn" id="platformsBtn" type="button" aria-label="Ouça em outras plataformas" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></svg>
+      </button>
+      <button class="lyrics-info-btn" id="playerLyricsBtn" type="button" aria-label="Ver letra e cifra das músicas">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="2.5"/><circle cx="16" cy="16" r="2.5"/></svg>
+      </button>
+    </div>
+    <div class="player-row player-row-bottom">
+      <button class="player-prev" id="playerPrev" type="button" aria-label="Música anterior">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 6h2v12H7zM19 6L9 12l10 6V6z"/></svg>
+      </button>
+      <button class="player-play" id="playerBtn" type="button" aria-label="Reproduzir ou pausar">
+        <svg id="playIcon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <button class="player-next" id="playerNext" type="button" aria-label="Próxima música">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15 6h2v12h-2zM5 6l10 6L5 18V6z"/></svg>
+      </button>
+      <div class="player-progress">
+        <span class="time" id="curTime">0:00</span>
+        <div class="bar" id="progressBar"><div class="bar-fill" id="barFill"></div></div>
+        <span class="time" id="totTime">3:42</span>
+      </div>
+      <div class="player-volume">
+        <button class="volume-btn" id="volumeBtn" type="button" aria-label="Volume">
+          <svg id="volumeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 010 7"/></svg>
+        </button>
+        <div class="volume-slider-wrap">
+          <input class="volume-slider" id="volumeSlider" type="range" min="0" max="100" value="70" aria-label="Ajustar volume">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="queue-panel" id="queuePanel" role="listbox" aria-label="Lista de músicas"></div>
+  <div class="platforms-panel" id="platformsPanel" role="menu" aria-label="Plataformas digitais">
+    <div class="platforms-panel-title">Ouça Blend nas Plataformas Digitais</div>
+    <div class="platforms-panel-grid" id="platformsPanelGrid"></div>
+  </div>
+</div>
+<div class="close-target" id="closeTarget" aria-hidden="true">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg>
+</div>
+<div class="minimize-target" id="minimizeTarget" aria-hidden="true">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 12h12"/></svg>
+</div>
+
+<!-- ================= BOTÃO VOLTAR AO TOPO ================= -->
+<button class="scroll-top-btn" id="scrollTopBtn" type="button" aria-label="Voltar ao topo">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 15l6-6 6 6"/></svg>
+</button>
+
+<!-- Nosso script principal (todo o comportamento interativo do site) -->
+<script src="js/script.js"></script>
+</body>
+</html>
